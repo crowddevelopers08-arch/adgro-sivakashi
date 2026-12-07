@@ -24,7 +24,7 @@ const BannerCtaSection = () => {
 
       <div className="max-w-[1500px] mx-auto px-0 sm:px-6 lg:px-0">
 
-        {/* ── MOBILE: banner carousel ── */}
+        {/* ── MOBILE: banner carousel */}
         <div className="mobile-banner md:hidden relative aspect-[941/1672] w-full overflow-hidden rounded-2xl bg-white">
           <img
             key={currentMobileBanner}

@@ -1,8 +1,8 @@
 "use client";
 import React, { useEffect, useState } from "react";
 
-const desktopBanners = ["/siva-ban-1.png", "/siva-ban.png"];
-const mobileBanners = ["/siva-mbles-2.png", "/siva-mble-2.png"];
+const desktopBanners = ["/sivak-ban-1.jpg", "/sivak-ban-2.webp"];
+const mobileBanners = ["/sivak-mbles-1.png", "/sivak-mbles-2.png"];
 
 const BannerCtaSection = () => {
   const [currentDesktopSlide, setCurrentDesktopSlide] = useState(0);
@@ -61,7 +61,7 @@ const BannerCtaSection = () => {
         </div>
 
         {/* ── DESKTOP: banner carousel ── */}
-        <div className="hidden lg:block relative w-full rounded-2xl overflow-hidden" style={{ height: "580px" }}>
+        <div className="hidden lg:block relative w-full rounded-2xl overflow-hidden" style={{ height: "620px" }}>
           <img
             key={currentDesktopBanner}
             src={currentDesktopBanner}

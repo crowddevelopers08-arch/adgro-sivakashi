@@ -1,4 +1,5 @@
-import BannerSection from "@/component/regrowth/banner-section";
+
+import BannerCtaSection from "@/component/regrowth/banner-section";
 import ClinicIntro from "@/component/regrowth/clinic-intro";
 import SimpleMap from "@/component/regrowth/comparison-section";
 import FaqSection from "@/component/regrowth/faq-section";
@@ -21,7 +22,7 @@ export default function Home() {
     <>
       <main className="min-h-screen bg-background">
         <GrohairTopBar />
-        <BannerSection />
+        <BannerCtaSection />
         <IVFHeroExact />
         {/* <HairTreatmentsBeforeAfter /> */}
         <ImageGridCarousel />

@@ -221,7 +221,6 @@ const IVFHeroExact = () => {
           </div>
         </div>
 
-        {/* RIGHT IMAGE BLOCK - Desktop Only with Carousel */}
         <div className="hidden lg:flex order-1 lg:order-2 relative justify-center lg:justify-end">
           {/* Carousel Container for Desktop */}
           <div className="relative w-full max-w-[650px]">

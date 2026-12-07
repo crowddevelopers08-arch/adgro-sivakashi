@@ -154,8 +154,8 @@ export default function PrivacyPolicyPage() {
               </li>
               <li>
                 <span className="font-semibold">Email:</span>{" "}
-                <a href="mailto:customercare@adgrohairsivakasi.in" className="text-[#e82625] hover:underline">
-                  customercare@adgrohairsivakasi.in
+                <a href="mailto:sivakasi@adgrohair.com" className="text-[#e82625] hover:underline">
+                  sivakasi@adgrohair.com
                 </a>
               </li>
             </ul>

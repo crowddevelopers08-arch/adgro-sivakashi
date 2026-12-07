@@ -1,5 +1,5 @@
-import BannerCtaSection from "@/component/banner-cta-section";
 import AdvertisementBanner from "@/component/comparison-section";
+import BannerCtaSection from "@/component/banner-cta-section";
 import DermatologistSection from "@/component/dermatologist-section";
 import RequestCallbackSection from "@/component/drag";
 import FAQSection from "@/component/faq";

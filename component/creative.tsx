@@ -138,7 +138,7 @@ const Creative = () => {
       <div className="relative z-10 mt-6 sm:mt-8 pt-4 border-t border-[#202020]/10">
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
           <p className="text-[#202020]/80 text-xs sm:text-sm font-medium">
-            Adgro Ambattur | Chennai
+            Adgro Sivakasi
           </p>
           <p className="text-[#202020]/80 text-xs sm:text-sm font-medium flex items-center gap-1">
             <span className="text-[#e82625]">✓</span> Free Consultation

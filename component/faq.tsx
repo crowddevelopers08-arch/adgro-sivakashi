@@ -3,9 +3,9 @@ import React, { useState } from "react";
 
 const faqs = [
   {
-    question: "How much does a hair transplant cost in Chennai?",
+    question: "How much does a hair transplant cost in Sivakasi?",
     answer:
-      "Hair transplant costs in Chennai vary based on the number of grafts needed and the technique used (FUE or DHI). At Advanced GroHair, we offer transparent pricing with no-cost EMI options — so you know exactly what you're paying for before you begin. Book a free consultation to get a personalised estimate.",
+      "Hair transplant costs in Sivakasi vary based on the number of grafts needed and the technique used (FUE or DHI). At Advanced GroHair, we offer transparent pricing with no-cost EMI options — so you know exactly what you're paying for before you begin. Book a free consultation to get a personalised estimate.",
   },
   {
     question: "What's the difference between FUE and DHI hair transplant?",
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Do you offer consultations for patients outside Sivakasi?",
     answer:
-      "Absolutely. While our Sivakasi clinic serves South Chennai, we have 60+ clinics across India. We also offer initial consultations over call so you can understand your options before visiting in person.",
+      "Absolutely. While our Sivakasi clinic serves patients across the region, we have 60+ clinics across India. We also offer initial consultations over call so you can understand your options before visiting in person.",
   },
 ];
 

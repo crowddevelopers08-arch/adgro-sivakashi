@@ -37,6 +37,7 @@ interface FormFieldsProps {
   handleConcernToggle: (concern: string) => void;
   handleSubmit: (e: React.FormEvent) => void;
   isSubmitting: boolean;
+  compact?: boolean;
 }
 
 const FormFields = ({
@@ -45,8 +46,9 @@ const FormFields = ({
   handleConcernToggle,
   handleSubmit,
   isSubmitting,
+  compact = false,
 }: FormFieldsProps) => (
-  <form onSubmit={handleSubmit} noValidate className="grid min-w-0 gap-6 xl:grid-cols-2 xl:gap-x-7">
+  <form onSubmit={handleSubmit} noValidate className="grid min-w-0 gap-5 xl:grid-cols-2 xl:gap-x-6">
     <div className="min-w-0 space-y-4">
     <input
       type="text"
@@ -85,9 +87,9 @@ const FormFields = ({
 
     <div className="pt-1">
       <p className="text-[13px] font-medium text-gray-600 mb-3">What Are Your Concerns</p>
-      <div className="flex flex-wrap gap-2">
+      <div className={compact ? "grid grid-cols-2 gap-2" : "flex flex-wrap gap-2"}>
         {CONCERN_OPTIONS.map((concern, index) => (
-          <label key={index} className={`flex min-h-10 items-center gap-2 border px-3 py-2 rounded-lg text-xs cursor-pointer transition-colors ${formData.concerns.includes(concern) ? "border-[#e82625]/60 bg-[#e82625]/10" : "border-gray-200 bg-white hover:bg-[#fff0f0]"}`}>
+          <label key={index} className={`flex min-h-10 items-center gap-2 border px-3 py-2 rounded-lg text-xs cursor-pointer transition-colors ${compact ? "min-w-0" : ""} ${formData.concerns.includes(concern) ? "border-[#e82625]/60 bg-[#e82625]/10" : "border-gray-200 bg-white hover:bg-[#fff0f0]"}`}>
             <input
               type="checkbox"
               checked={formData.concerns.includes(concern)}
@@ -95,7 +97,7 @@ const FormFields = ({
               className="h-3 w-3 accent-[#e82625]"
               disabled={isSubmitting}
             />
-            <span>{concern}</span>
+            <span className={compact ? "min-w-0 leading-snug" : ""}>{concern}</span>
           </label>
         ))}
       </div>
@@ -104,16 +106,16 @@ const FormFields = ({
     </div>
     <div className="min-w-0 space-y-6 xl:border-l xl:border-gray-200 xl:pl-7">
     <div className="pt-1">
-      <p className="text-[13px] font-medium text-gray-600 mb-3">Select Your Hair Loss Stage</p>
-      <div className="grid grid-cols-3 gap-2 min-[400px]:grid-cols-5">
+      <p className="mb-3 text-[13px] font-semibold text-gray-700">Select Your Hair Loss Stage</p>
+      <div className="flex flex-wrap justify-center gap-2">
         {HAIR_LOSS_STAGE_OPTIONS.map((stage) => (
           <label
             key={stage.id}
-            className={`min-w-0 cursor-pointer overflow-hidden rounded-xl border transition focus-within:ring-2 focus-within:ring-[#e82625] ${
+            className={`basis-[calc((100%_-_16px)/3)] cursor-pointer overflow-hidden rounded-xl border bg-white transition focus-within:ring-2 focus-within:ring-[#e82625] ${
               formData.hairLossStage === stage.label
-                ? "border-[#e82625] ring-2 ring-[#e82625]/40"
-                : "border-gray-200 hover:border-[#e82625]/40"
-            } bg-white ${isSubmitting ? "opacity-60 pointer-events-none" : ""}`}
+                ? "border-[#e82625] bg-[#fff6f6] ring-2 ring-[#e82625]/30"
+                : "border-gray-200 hover:border-[#e82625]/40 hover:bg-[#fffafa]"
+            } ${isSubmitting ? "pointer-events-none opacity-60" : ""}`}
           >
             <input
               type="radio"
@@ -124,10 +126,10 @@ const FormFields = ({
               className="sr-only"
               disabled={isSubmitting}
             />
-            <div className="relative aspect-square w-full bg-white">
-              <Image src={stage.imageSrc} alt={stage.label} fill sizes="(max-width: 399px) 27vw, (max-width: 1023px) 16vw, 90px" className="object-contain" />
+            <div className="relative mx-auto mt-2.5 h-12 w-12">
+              <Image src={stage.imageSrc} alt={stage.label} fill sizes="48px" className="object-contain" />
             </div>
-            <div className="py-2 text-center text-[11px] text-[#202020] font-medium">{stage.label}</div>
+            <div className="whitespace-nowrap px-1 pb-2.5 pt-1.5 text-center text-[11px] font-semibold text-[#202020]">{stage.label}</div>
           </label>
         ))}
       </div>
@@ -164,7 +166,7 @@ const FormFields = ({
   </form>
 );
 
-const RequestCallbackSection = () => {
+const RequestCallbackSection = ({ formOnly = false }: { formOnly?: boolean }) => {
   const router = useRouter();
   const [formData, setFormData] = useState<FormData>({
     name: "",
@@ -327,9 +329,9 @@ const RequestCallbackSection = () => {
         </div>
       )}
 
-      <section id="form" className="w-full scroll-mt-24 bg-white px-4 py-10 sm:px-6 sm:py-14 lg:py-10">
+      <section id={formOnly ? undefined : "form"} className={formOnly ? "w-full" : "w-full scroll-mt-24 bg-white px-4 py-10 sm:px-6 sm:py-14 lg:py-10"}>
         <div className="mx-auto max-w-[1280px]">
-          <div className="mb-8 flex flex-col items-center gap-4 text-center">
+          <div className={formOnly ? "hidden" : "mb-8 flex flex-col items-center gap-4 text-center"}>
                 <h2 className="mx-auto max-w-[1000px] text-balance text-[26px] sm:text-[34px] lg:text-[36px] font-extrabold leading-tight text-[#202020]">
                   Get Your Free Hair Analysis - No Commitment, No Cost.
                 </h2>
@@ -337,8 +339,8 @@ const RequestCallbackSection = () => {
                   Tell us about your concern and we will call you back within 24 hours.
                 </p>
           </div>
-          <div className="grid items-stretch gap-5 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.5fr)] lg:gap-7">
-            <div className="relative order-2 flex min-w-0 flex-col justify-center overflow-hidden rounded-[24px] bg-[#1c1c1c] p-6 sm:p-8 lg:order-1">
+          <div className={formOnly ? "block" : "grid items-stretch gap-5 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.5fr)] lg:gap-7"}>
+            <div className={formOnly ? "hidden" : "relative order-2 flex min-w-0 flex-col justify-center overflow-hidden rounded-[24px] bg-[#1c1c1c] p-6 sm:p-8 lg:order-1"}>
               <span aria-hidden="true" className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full border-[40px] border-[#e82625]/10" />
               <span aria-hidden="true" className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-[#e82625] pt-3 font-serif text-[48px] leading-none text-white">&ldquo;</span>
               <div className="relative flex w-full flex-col gap-6 text-white">
@@ -354,13 +356,13 @@ const RequestCallbackSection = () => {
                 </div>
               </div>
             </div>
-            <div className="order-1 min-w-0 rounded-[24px] border border-gray-200 bg-white p-5 text-[#202020] shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-7 lg:order-2 xl:p-8">
+            <div className={formOnly ? "min-w-0 rounded-[24px] border border-gray-200 bg-white p-5 text-[#202020] shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-7 xl:p-8" : "order-1 min-w-0 rounded-[24px] border border-gray-200 bg-white p-5 text-[#202020] shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-7 lg:order-2 xl:p-8"}>
                 {submitStatus.type && (
                   <div role="status" aria-live="polite" className={`mb-4 p-3 rounded-lg text-sm ${submitStatus.type === "success" ? "bg-green-50 text-green-800" : "bg-red-50 text-red-800"}`}>
                     {submitStatus.message}
                   </div>
                 )}
-                <FormFields {...sharedFormProps} />
+                <FormFields {...sharedFormProps} compact={formOnly} />
             </div>
           </div>
         </div>

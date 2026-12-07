@@ -2,7 +2,7 @@
 import React from "react";
 
 const paragraphs = [
-  "Advanced GroHair is one of Chennai's leading hair and skin clinics, with a dedicated center in Sivakasi serving patients across South Chennai. If you've been searching for a \"hair transplant clinic near me\" or a \"trichologist near me\" — your search ends here.",
+  "Advanced GroHair is a leading hair and skin clinic in Sivakasi, serving patients across the region. If you've been searching for a \"hair transplant clinic near me\" or a \"trichologist near me\" — your search ends here.",
   "Our Sivakasi clinic offers everything from a first-time hair fall consultation to full hair transplant surgery, all under one roof. We also offer advanced scalp analysis, Growth therapy, laser hair regrowth, and cosmetic hair systems — tailored to your budget and lifestyle.",
   "We don't believe in a one-size-fits-all approach. Every patient gets a personalised treatment plan, flexible financing, and a care team that actually follows through.",
 ];
@@ -27,11 +27,11 @@ const LocationSection = () => {
               <path d="M6 0C3.24 0 1 2.24 1 5C1 8.5 6 14 6 14C6 14 11 8.5 11 5C11 2.24 8.76 0 6 0Z" fill="#e82625" />
               <circle cx="6" cy="5" r="1.8" fill="#0a0a0a" />
             </svg>
-            Sivakasi, South Chennai
+            Sivakasi, Tamil Nadu
           </span>
           <h2 className="text-[28px] sm:text-[34px] lg:text-[42px] font-extrabold text-white leading-[1.15] tracking-tight">
             Looking for a Hair Clinic Near You in Sivakasi?{" "}
-            <span className="text-[#e82625]">We're Closer Than You Think.</span>
+            <span className="text-[#e82625]">We&apos;re Closer Than You Think.</span>
           </h2>
           {/* <div aria-hidden="true" className="h-1 w-16 rounded-full bg-[#e82625]" /> */}
           <div className="hidden pt-2 lg:block">

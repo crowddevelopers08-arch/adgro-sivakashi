@@ -50,14 +50,14 @@ const Footer = () => {
                   Adgro Hair Sivakasi
               </li>
               <li className="text-sm leading-relaxed">
-                Second Floor Block No.20, Sankaran Avenue, Plot No.31, Pandian St, Indira Gandhi Nagar, Sivakasi, Chennai, Tamil Nadu 600042
+                1st Floor, #100A, Gandhi Road, Maninagar, Sivakasi, Tamil Nadu 626123. Landmark: Above Jockey Showroom.
               </li>
               <li>
                 <a
-                  href="mailto:customercare@adgrohairsivakasi.in"
+                  href="mailto:sivakasi@adgrohair.com"
                   className="break-words hover:text-[#e82625] transition"
                 >
-                  customercare@adgrohairsivakasi.in
+                  sivakasi@adgrohair.com
                 </a>
               </li>
               <li>

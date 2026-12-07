@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 
 const desktopBanners = ["/sivak-ban-1.jpg", "/sivak-ban-2.webp"];
-const mobileBanners = ["/sivak-mbles-1.png", "/sivak-mbles-2.png"];
+const mobileBanners = ["/sivak-mbl-1.png", "/sivak-mbl-2.png"];
 
 const BannerCtaSection = () => {
   const [currentDesktopSlide, setCurrentDesktopSlide] = useState(0);

@@ -9,7 +9,7 @@ const IVFHeroExact = () => {
       <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-10 max-[470px]:py-6 lg:py-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-start">
 
-          {/* ── LEFT: Text Content ── */}
+          {/* ── LEFT: Text Contt ── */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
 
             {/* Heading */}

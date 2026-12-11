@@ -91,11 +91,11 @@ export default function PrivacyPolicyPage() {
       {/* Top bar */}
       <header className="border-b border-[#fdd] bg-white">
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-4 py-4 sm:px-6">
-          <Link href="/hair-treatment" aria-label="Advanced GroHair Sivakasi - Home" className="relative block h-[48px] w-[160px] sm:h-[55px] sm:w-[200px]">
+          <Link href="/" aria-label="Advanced GroHair Sivakasi - Home" className="relative block h-[48px] w-[160px] sm:h-[55px] sm:w-[200px]">
             <Image src="/ambatur-logo.jpg" alt="Advanced GroHair Sivakasi" fill className="object-contain object-left" sizes="200px" priority />
           </Link>
           <Link
-            href="/hair-treatment"
+            href="/"
             className="rounded-md bg-[#e82625] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#c41e1d]"
           >
             Back to Home

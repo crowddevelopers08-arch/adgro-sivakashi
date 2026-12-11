@@ -12,7 +12,7 @@ export default function ThankYouPage() {
       <p className="mb-8 max-w-[460px] text-gray-500">
         We&apos;ve received your details. Our Advanced GroHair Sivakasi team will call you shortly to confirm your free consultation.
       </p>
-      <a href="/hair-treatment" className="rounded-md bg-[#e82625] px-8 py-3 font-semibold text-white shadow-lg transition-colors hover:bg-[#c41e1d]">
+      <a href="/" className="rounded-md bg-[#e82625] px-8 py-3 font-semibold text-white shadow-lg transition-colors hover:bg-[#c41e1d]">
         Back to Home
       </a>
     </main>

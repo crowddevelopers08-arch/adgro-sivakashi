@@ -63,85 +63,18 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${outfit.variable} antialiased`}>
       <head>
-        {/* Google Tag Manager */}
-        <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function(w,d,s,l,i){
-                w[l]=w[l]||[];
-                w[l].push({'gtm.start':
-                new Date().getTime(),event:'gtm.js'});
-                var f=d.getElementsByTagName(s)[0],
-                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-                j.async=true;j.src=
-                'https://www.googletagmanager.com/gtm.js?id='+i+dl;
-                f.parentNode.insertBefore(j,f);
-              })(window,document,'script','dataLayer','GTM-W3BNH276');
-            `,
-          }}
-        />
-
-        {/* Google Analytics 4 - G-FR90F9TQWP */}
-        <Script
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtag/js?id=G-FR90F9TQWP"
-        />
-        <Script
-          id="google-analytics-1"
-          strategy="afterInteractive"
-        >
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-FR90F9TQWP');
-          `}
+        <Script id="google-tag-manager-pwt2nwtw-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
         </Script>
-        
-        {/* Google Ads - AW-11124508870 */}
         <Script
+          id="google-tag-manager-pwt2nwtw"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PWT2NWTW"
           strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtag/js?id=AW-11124508870"
         />
-        <Script
-          id="google-analytics-2"
-          strategy="afterInteractive"
-        >
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'AW-11124508870');
-          `}
-        </Script>
-        
-        {/* Microsoft Clarity Tracking Code */}
-        <Script
-          id="microsoft-clarity-init"
-          strategy="afterInteractive"
-        >
-          {`
-            (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "vmdhtaaf5n");
-          `}
-        </Script>
       </head>
       <body className="font-sans">
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-W3BNH276"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
-
         {children}
       </body>
     </html>

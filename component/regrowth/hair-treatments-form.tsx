@@ -151,7 +151,7 @@ export default function HairTreatmentsForm() {
       }
 
       resetForm();
-      router.push("/hair-treatment/thank-you");
+      router.push("/thank-you");
     } catch (error) {
       console.error("Hair treatments form submission error:", error);
       setSubmitError(
@@ -341,7 +341,7 @@ export default function HairTreatmentsForm() {
         <p className="mt-4 text-[10px] text-center text-gray-500">
           By booking, you agree to our Terms of Service and{" "}
           <Link
-            href="/hair-treatment/privacy-policy"
+            href="/privacy-policy"
             className="text-[#e82625] underline underline-offset-2"
           >
             Privacy Policy
